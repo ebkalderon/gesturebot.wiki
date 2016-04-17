@@ -1,5 +1,10 @@
 Welcome to the gesturebot wiki!
 
+### Documentation
+
+* [Arduino website](https://www.arduino.cc/)
+* [C# Documentation](https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
+
 ### Protocol for USB
 
 * `move <number>`
