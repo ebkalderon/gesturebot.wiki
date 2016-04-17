@@ -4,6 +4,7 @@ Welcome to the gesturebot wiki!
 
 * [Arduino website](https://www.arduino.cc/)
 * [C# Documentation](https://msdn.microsoft.com/en-us/library/618ayhy6.aspx)
+* [Kinect SDK](https://msdn.microsoft.com/en-us/library/hh855377.aspx)
 
 ### Protocol for USB
 
