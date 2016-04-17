@@ -1,6 +1,6 @@
 Welcome to the gesturebot wiki!
 
-## Protocol for USB
+### Protocol for USB
 
 * `move <number>`
   * **0-89**: Forward
