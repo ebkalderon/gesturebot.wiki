@@ -13,11 +13,9 @@ Welcome to the gesturebot wiki!
   * **0**: Stop
   * **1 to 100**: Forward
 * `left <number>`
-  * **0-89**: Speed
-  * **90**: Stop
+  * **0-100**: Speed
 * `right <number>`
-  * **0-89**: Speed
-  * **90**: Stop
+  * **0-100**: Speed
 * `circle <number>`
   * **-100 to -1**: Left?
   * **0**: Stop
