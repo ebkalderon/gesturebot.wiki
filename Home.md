@@ -17,6 +17,6 @@ Welcome to the gesturebot wiki!
 * `right <number>`
   * **0-100**: Speed
 * `circle <number>`
-  * **-100 to -1**: Left?
+  * **-100 to -1**: Right
   * **0**: Stop
-  * **1 to 100**: Right?
+  * **1 to 100**: Left
