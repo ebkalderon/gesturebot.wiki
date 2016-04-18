@@ -9,9 +9,9 @@ Welcome to the gesturebot wiki!
 ### Protocol for USB
 
 * `move <number>`
-  * **0-89**: Forward
-  * **90**: Stop
-  * **91-180**: Backward
+  * **-100 to -1**: Backward
+  * **0**: Stop
+  * **1 to 100**: Forward
 * `left <number>`
   * **0-89**: Speed
   * **90**: Stop
@@ -19,6 +19,6 @@ Welcome to the gesturebot wiki!
   * **0-89**: Speed
   * **90**: Stop
 * `circle <number>`
-  * **0-89**: Left?
-  * **90**: Stop
-  * **91-180**: Right?
+  * **-100 to -1**: Left?
+  * **0**: Stop
+  * **1 to 100**: Right?
